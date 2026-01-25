@@ -1,6 +1,5 @@
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
-import Image from "next/image";
 import Link from "next/link";
 
 type Props = {
@@ -20,7 +19,6 @@ export function DesktopNav({ items, className }: Props) {
       )}
     >
       <Link href="/" className="flex items-center gap-2">
-        {/* <Image src="/logo.svg" alt="logo" width={86} height={26} /> */}
         <span className="text-2xl font-semibold tracking-tight">
           <span className="text-foreground">Synthex</span>
         </span>
@@ -37,9 +35,6 @@ export function DesktopNav({ items, className }: Props) {
         ))}
       </div>
       <div className="flex items-center gap-5">
-        {/* <Link href="/#features" className="text-sm font-medium text-foreground/70 hover:text-foreground">
-          Se connecter
-        </Link> */}
         <Button
           asChild
           className="rounded-full bg-[#2718D8] px-6 text-sm font-semibold text-white hover:bg-[#1F13B5]"

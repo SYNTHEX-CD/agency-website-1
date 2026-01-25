@@ -35,9 +35,9 @@ export function Realizations() {
             Réalisations
           </p>
           <h2 className="text-balance text-4xl leading-[1.05] font-semibold tracking-tight md:text-6xl">
-            Là où l'innovation
+            Là où l&apos;innovation
             <br />
-            rencontre l'architecture
+            rencontre l&apos;architecture
           </h2>
         </div>
 

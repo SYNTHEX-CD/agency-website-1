@@ -1,7 +1,6 @@
 import { Drawer, DrawerContent, DrawerTrigger, DrawerTitle } from "@/components/ui/drawer";
 import { cn } from "@/lib/utils";
 import { Menu } from "lucide-react";
-import Image from "next/image";
 import Link from "next/link";
 
 type Props = {
@@ -15,8 +14,7 @@ type Props = {
 export function MobileNav({ items, className }: Props) {
   return (
     <nav className={cn("flex w-full max-w-7xl items-center justify-between gap-4", className)}>
-      <Link href="/">
-        {/* <Image src="/logo.svg" alt="logo" width={86} height={26} /> */}
+        <Link href="/">
         <span className="text-2xl font-semibold tracking-tight">
           <span className="text-foreground">Synthex</span>
         </span>
@@ -33,9 +31,6 @@ export function MobileNav({ items, className }: Props) {
               {item.label}
             </Link>
           ))}
-          {/* <Link href="/#features" className="pt-2 text-sm font-medium">
-            Se connecter
-          </Link> */}
           <Link href="/pricing" className="text-sm font-semibold text-[#2718D8]">
             Commencer maintenant
           </Link>
